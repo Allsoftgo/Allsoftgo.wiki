@@ -1,0 +1,2 @@
+Welcome to the Allsoftgo wiki!
+Did you know SMEs are 50% more likely to be subject to a ransomware attack? This is because they don’t have the security infrastructure in place that large corporations have. With Allsoftgo’s ransomware-proof product, at the click of a button, you can sleep easy knowing that if you are attacked, all your data is protected. Allsoftgo aims to reduce the risks and minimize consequences of cyberattacks of your business. Together, we protect your applications and network. https://www.allsoftgo.com/cybersecurity.html
